@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 🖤</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: black;
+      color: white;
+      font-family: 'Courier New', monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 600px;
+    }
+
+    h1 {
+      font-size: 28px;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+      color: #ff4d6d;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff4d6d; }
+      to { text-shadow: 0 0 25px #ff1e4d, 0 0 40px #ff1e4d; }
+    }
+
+    .typing {
+      font-size: 18px;
+      border-right: 2px solid white;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      animation: typing 8s steps(80, end) forwards, blink 1s infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent }
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 10px 25px;
+      border: 1px solid #ff4d6d;
+      background: transparent;
+      color: #ff4d6d;
+      cursor: pointer;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff4d6d;
+      color: black;
+      box-shadow: 0 0 15px #ff4d6d;
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 20px;
+      font-size: 16px;
+      color: #ccc;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Hey Palchin 🖤</h1>
+
+  <div class="typing">
+    I know you're not feeling your best today...  
+    but you don't have to go through it alone.  
+    Just breathe, relax, and let the world slow down for you.
+  </div>
+
+  <button onclick="showMsg()">Tap me 💌</button>
+
+  <div id="extra" class="hidden">
+    You don't need to be strong today...  
+    just be you.  
+    And I'm right here, quietly caring for you 🖤
+  </div>
+
+</div>
+
+<script>
+  function showMsg() {
+    document.getElementById("extra").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
